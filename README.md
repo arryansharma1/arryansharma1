@@ -16,7 +16,7 @@
 ## 👨‍💻 About Me
 
 <!-- GIF is rotated daily by .github/workflows/rotate-gif.yml — DO NOT change the alt="daily gif" attribute -->
-<img align="right" width="300" alt="daily gif" src="https://media.giphy.com/media/l3q2K5jinAlChoCLS/giphy.gif"/>
+<img align="right" width="300" alt="daily gif" src="https://media.giphy.com/media/4JVTF9zR9BicshFAb7/giphy.gif"/>
 
 <div align="left">
 
